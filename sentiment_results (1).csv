@@ -1,0 +1,56 @@
+review,review_clean,Sentiment
+I love this product!,I love this product,Positive
+"Terrible experience, will not buy again.","Terrible experience, will not buy again.",Negative
+"Pretty good, satisfied.","Pretty good, satisfied.",Positive
+Worst customer service ever.,Worst customer service ever.,Negative
+Amazing quality and fast delivery!,Amazing quality and fast delivery,Positive
+"Not bad, could be better.","Not bad, could be better.",Positive
+This is the best purchase I've made.,This is the best purchase I've made.,Positive
+"I hate this item, it broke quickly.","I hate this item, it broke quickly.",Negative
+Decent value for money.,Decent value for money.,Positive
+Exceeded my expectations!,Exceeded my expectations,Neutral
+Completely useless. Waste of money.,Completely useless. Waste of money.,Negative
+I like it a lot.,I like it a lot.,Positive
+"Mediocre product, nothing special.","Mediocre product, nothing special.",Negative
+Great support from the team.,Great support from the team.,Positive
+Would not recommend.,Would not recommend.,Negative
+Fantastic — 5 stars!,Fantastic 5 stars,Positive
+"Okay experience, shipping was slow.","Okay experience, shipping was slow.",Positive
+Loved the design and build quality.,Loved the design and build quality.,Positive
+"Broke after one use, disappointed.","Broke after one use, disappointed.",Negative
+Satisfactory performance for the price.,Satisfactory performance for the price.,Positive
+Not worth the price.,Not worth the price.,Negative
+Very happy with the purchase!,Very happy with the purchase,Positive
+"Awful packaging, arrived damaged.","Awful packaging, arrived damaged.",Negative
+Works as described.,Works as described.,Neutral
+Superb quality and excellent support.,Superb quality and excellent support.,Positive
+Would buy again.,Would buy again.,Neutral
+Service was rude and slow.,Service was rude and slow.,Negative
+Fine for casual use.,Fine for casual use.,Positive
+Two thumbs up!,Two thumbs up,Neutral
+I don't like the interface.,I don't like the interface.,Negative
+Pretty decent overall.,Pretty decent overall.,Positive
+Horrible — arrived late and broken.,Horrible arrived late and broken.,Negative
+Excellent features and easy to use.,Excellent features and easy to use.,Positive
+Not recommended at all.,Not recommended at all.,Negative
+Good value.,Good value.,Positive
+Perfect for my needs.,Perfect for my needs.,Positive
+Extremely disappointed.,Extremely disappointed.,Negative
+Good enough for the price.,Good enough for the price.,Positive
+Top notch product!,Top notch product,Positive
+Doesn't work as advertised.,Doesn't work as advertised.,Neutral
+Pleasantly surprised by the performance.,Pleasantly surprised by the performance.,Positive
+"Major defects, avoid.","Major defects, avoid.",Negative
+Nice feel and fast.,Nice feel and fast.,Positive
+"Not great, not terrible.","Not great, not terrible.",Negative
+I would purchase again.,I would purchase again.,Neutral
+Bad quality control.,Bad quality control.,Negative
+Solid device and battery life.,Solid device and battery life.,Positive
+It's okay.,It's okay.,Positive
+Truly excellent experience!,Truly excellent experience,Positive
+Stopped working within a week.,Stopped working within a week.,Negative
+"Works fine, meets expectations.","Works fine, meets expectations.",Positive
+Poor instructions and setup.,Poor instructions and setup.,Negative
+Very pleased with the functionality.,Very pleased with the functionality.,Positive
+It met my needs.,It met my needs.,Neutral
+Regret buying this.,Regret buying this.,Negative
